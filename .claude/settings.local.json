@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp:*)",
+      "Bash(start \"\" \"https://mcp.supabase.com/mcp?project_ref=lxawochusiprykajxtcd\")",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"Invoke-RestMethod -Uri ''https://lxawochusiprykajxtcd.supabase.co/rest/v1/letters?select=*&limit=1'' -Headers @{apikey=''eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx4YXdvY2h1c2lwcnlrYWp4dGNkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njk1ODA3MDIsImV4cCI6MjA4NTE1NjcwMn0.TBccYIRXF5otbulHwGqYnF_hXqRti4NnlpRWC8EGUuU''}\")"
+    ]
+  }
+}
